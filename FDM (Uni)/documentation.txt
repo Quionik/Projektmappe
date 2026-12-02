@@ -1,0 +1,15 @@
+tools needed:
+Numpy, Pillow. ucimlrepo -> pip install numpy pillow ucimlrepo
+
+compile:
+Python3 main.py
+
+Wenn compiled:
+You have 3 options:
+1. image: You can choose an image to be used in part one of the assignment. Give the name of the picture, there is a test image called "smaller.jpg".
+You can use this one with just typing smaller.jpg. The output file should be named afterwards (e. g. out.jpg). Then you can choose the algorithm and the
+hyperparameter.
+2. knn: This is just a demo for the algorithm with the wine quality files loaded. 
+3. Compare: After this option you can choose from 4 different data sets (2 were needed but we made 4 so we were able to see the differences). You can
+choose the hyperparameter afterwards.
+
