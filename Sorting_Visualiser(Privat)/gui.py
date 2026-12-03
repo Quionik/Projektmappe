@@ -4,10 +4,8 @@ from PyQt5.QtWidgets import (QApplication, QMainWindow, QPushButton,
                              QVBoxLayout, QWidget, QLabel)
 from PyQt5.QtCore import Qt, QTimer
 from PyQt5.QtGui import QPainter, QColor, QBrush
-from pandas import pivot
 from testlist import generate_test_list
 import time
-import numpy as np
 
 # Basisklasse für Sortieralgorithmen
 class SortingAlgorithmBase:
@@ -16,6 +14,7 @@ class SortingAlgorithmBase:
         self.canvas = canvas
         self.n = len(array)
         self.operations = 0
+        self.nearly_hits = 0
 
     def mark(self, indices, color='red'):
         self.canvas.color_array = ['blue'] * self.n
@@ -475,7 +474,7 @@ class SortingVisualizer(QMainWindow):
             if self.sorter is not None:
                 stats_text = f"Operationen: {self.sorter.operations}"
                 # Nearly hit Counter für BogoSort anzeigen
-                if hasattr(self.sorter, 'nearly_hits'):
+                if isinstance(self.sorter, bogosort):
                     stats_text += f"\nNearly hits: {self.sorter.nearly_hits}"
                 self.stats_label.setText(stats_text)
                 if self.start_time:

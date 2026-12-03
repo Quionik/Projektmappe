@@ -1,0 +1,7 @@
+numpy
+pandas
+Pillow
+PyQt5
+pytest
+scikit-learn
+ucimlrepo
